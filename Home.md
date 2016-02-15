@@ -30,3 +30,7 @@ Welcome to the FarmHand wiki!
 
 <br>
 
+==<font face="Arial"><b>Abstract</b></font>==
+<p align="justify"><font face="Times New Roman" size="4">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is obvious that there are many visible constraints such as socio-economic regression that are causing stagnation in the agricultural sector of our country, most specifically in our rice sector.</font></p>
+<br>
