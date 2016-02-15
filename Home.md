@@ -55,20 +55,67 @@ Welcome to the FarmHand wiki!
    <th width ="200">Effect</th>
 </tr>
 <tr align="center" bgcolor=#F0F8FF>
-   <td>Iñigo Marquez</td>
-   <td>Project Manager/Database Design and Development</td>
+   <td>Lack of transportation in rural areas</td>
+   <td>Dependency on middleman</td>
    </tr>
 
 <tr align="center" bgcolor=#F0F8FF>
-   <td>Jayrone Karl De Ocampo</td>
-   <td>Mobile App Design and Development</td>
+   <td>Lack of trading abilities</td>
+   <td>Dependency on middleman</td>
    </tr>
 
 <tr align="center" bgcolor=#F0F8FF>
-   <td>Franz Paungan</td>
-   <td>Application Design and Developmen</td>
+   <td>Lack of knowledge about the pricing</td>
+   <td>Dependency on middleman</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Lack of warehousing</td>
+   <td>Dependency on middleman</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Lack of awareness in current affairs</td>
+   <td>Dependency on middleman</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Lack of climate awareness</td>
+   <td>Dependency on middleman</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Lack of interest in technology</td>
+   <td>Ignorance in farming modernization</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Lack of communication per coop</td>
+   <td>Hostility, ignorance and rivalry between farmers</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Lack of communication with farmers from different areas</td>
+   <td>Ignorance in comparison of prices</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Lack of knowledge with routes, roads, and infrastructures</td>
+   <td>Taken advantage easily by middlemen coming with more excuses</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Most farmers are getting old and retiring</td>
+   <td>Shortage of Filipino farmers</td>
    </tr>
 
 </table>
 
 <br>
+
+==<font face="Arial"><b>Technology Options</b></font>==
+<font face="Times New Roman" size="4">
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;o  Website (Trading Site)<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;o  Mobile Application (Hand-Held Version)<br>
