@@ -34,3 +34,15 @@ Welcome to the FarmHand wiki!
 <p align="justify"><font face="Times New Roman" size="4">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is obvious that there are many visible constraints such as socio-economic regression that are causing stagnation in the agricultural sector of our country, most specifically in our rice sector.</font></p>
 <br>
+
+==<font face="Arial"><b>Problem Objective</b></font>==
+<font face="Times New Roman" size="4">
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     o	To provide a medium where all of our clients and stakeholders can communicate and transact easily and conveniently<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     o	To have more prospects and investors  in the agricultural sector, specifically in the rice sector<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     o	To promote transparency in terms of Rice trading and to eliminate those corrupted middlemen<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     o	To make the farmers source of income more sustainable<br>
