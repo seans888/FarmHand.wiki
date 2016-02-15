@@ -46,3 +46,29 @@ Welcome to the FarmHand wiki!
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     o	To promote transparency in terms of Rice trading and to eliminate those corrupted middlemen<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     o	To make the farmers source of income more sustainable<br>
+
+
+==<font face="Arial"><b>Analaysis</b></font>==
+<br><table border="1" width="600" align="center">
+<tr bgcolor=#7FFFD4>
+   <th width="210">Cause</th>
+   <th width ="200">Effect</th>
+</tr>
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Iñigo Marquez</td>
+   <td>Project Manager/Database Design and Development</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Jayrone Karl De Ocampo</td>
+   <td>Mobile App Design and Development</td>
+   </tr>
+
+<tr align="center" bgcolor=#F0F8FF>
+   <td>Franz Paungan</td>
+   <td>Application Design and Developmen</td>
+   </tr>
+
+</table>
+
+<br>
