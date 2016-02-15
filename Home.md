@@ -19,7 +19,7 @@ Welcome to the FarmHand wiki!
 <tr align="center" bgcolor=#F0F8FF>
    <td>Angelo Costales</td>
    <td>Project Programmer/Project Documenter</td>
-   <td>a@student.apc.edu.ph</td></tr>
+   <td>agcostales1995@gmail.com</td></tr>
 
 <tr align="center" bgcolor=#F0F8FF>
    <td>Franz Paungan De Mesa</td>
